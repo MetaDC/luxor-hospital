@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <!-- Google tag (gtag.js) -->
@@ -152,7 +152,9 @@
         visibility: visible;
         transform: translateX(-50%) scale(1);
         /* Ensure it scales in place */
-        transition: opacity 300ms ease, transform 300ms ease;
+        transition:
+          opacity 300ms ease,
+          transform 300ms ease;
       }
 
       .dropdown-menus-1 {
@@ -765,8 +767,10 @@
       }
 
       .award-certi .swiper-slide img {
-        box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.5),
-          0px -4px 10px rgba(0, 0, 0, 0.5), 4px 0px 10px rgba(0, 0, 0, 0.5),
+        box-shadow:
+          0px 4px 10px rgba(0, 0, 0, 0.5),
+          0px -4px 10px rgba(0, 0, 0, 0.5),
+          4px 0px 10px rgba(0, 0, 0, 0.5),
           -4px 0px 10px rgba(0, 0, 0, 0.5);
         /* Four sides shadow */
       }
@@ -1550,7 +1554,7 @@
                     <a href="blog.html">Blogs</a>
                   </li>
                   <li>
-                    <a href="academics.html">Academics</a>
+                    <a href="academic.html">Academics</a>
                   </li>
                 </ul>
               </div>
@@ -2574,7 +2578,7 @@
           // Get the trigger and associated menu
           const trigger = dropdown.querySelector("a");
           const menu = dropdown.querySelector(
-            ".dropdown-menus, .dropdown-menus-1, .dropdown-menus-2"
+            ".dropdown-menus, .dropdown-menus-1, .dropdown-menus-2",
           );
 
           // Toggle dropdown on click
@@ -2584,7 +2588,7 @@
             // Close all other dropdowns
             dropdowns.forEach((otherDropdown) => {
               const otherMenu = otherDropdown.querySelector(
-                ".dropdown-menus, .dropdown-menus-1, .dropdown-menus-2"
+                ".dropdown-menus, .dropdown-menus-1, .dropdown-menus-2",
               );
               if (otherMenu !== menu) {
                 otherMenu.style.display = "none";
@@ -2602,7 +2606,7 @@
           if (!e.target.closest(".mega-dropdown")) {
             dropdowns.forEach((dropdown) => {
               const menu = dropdown.querySelector(
-                ".dropdown-menus, .dropdown-menus-1, .dropdown-menus-2"
+                ".dropdown-menus, .dropdown-menus-1, .dropdown-menus-2",
               );
               menu.style.display = "none";
             });
@@ -2691,7 +2695,7 @@
       }
 
       // Event listener for search input field
-      document
+      (document
         .getElementById("searchInput")
         ?.addEventListener("input", function (event) {
           var keyword = event.target.value.trim().toLowerCase(); // Get the entered search keyword
@@ -2724,7 +2728,7 @@
         // Show all blogs initially
         document.addEventListener("DOMContentLoaded", function () {
           getData(allBlogs);
-        });
+        }));
     </script>
 
     <script>
