@@ -1,0 +1,32 @@
+RewriteEngine On
+
+# Force HTTPS and non-www canonical domain
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\.luxorhospital\.com$ [NC]
+RewriteRule ^(.*)$ https://luxorhospital.com/$1 [L,R=301]
+
+# Redirect /index.html to root /
+RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
+RewriteRule ^index\.html$ https://luxorhospital.com/ [R=301,L]
+
+# Redirect legacy & duplicate URLs
+Redirect 301 /index2.html https://luxorhospital.com/
+Redirect 301 /index-2.html https://luxorhospital.com/
+Redirect 301 /index3.html https://luxorhospital.com/
+Redirect 301 /oldindex.html https://luxorhospital.com/
+Redirect 301 /best-cosmetic-surgeon-in-vadodara.html https://luxorhospital.com/best-cosmetic-surgeon-in-vadodara/
+Redirect 301 /hair-transplant-techniques/ https://luxorhospital.com/hair.html
+Redirect 301 /fue-vs-fut-hair-transplant-in-vadodara/ https://luxorhospital.com/hair.html
+Redirect 301 /gender-reassignment/ https://luxorhospital.com/gender-reassignment.html
+Redirect 301 /body/brazilian-buttock-lift/ https://luxorhospital.com/brazilian-butt-lift.html
+
+# Return 410 Gone for deleted spa template pages and injected spam paths
+RewriteRule ^shopdetail/ - [G,L]
+Redirect 410 /spa-facials.html
+Redirect 410 /massages.html
+Redirect 410 /hydro-therapy.html
+Redirect 410 /thermo-stone.html
+Redirect 410 /body-treatments.html
+Redirect 410 /client-story-details.html
+Redirect 410 /pricing-plans.html
+Redirect 410 /product-details.html
