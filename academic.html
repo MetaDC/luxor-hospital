@@ -243,7 +243,7 @@
         box-shadow: 0 0 30px rgba(0, 0, 0, 0.08);
         margin-bottom: 30px;
         transition: all 0.3s ease;
-        height: 100%;
+        height: auto;
       }
 
       .academic-card:hover {
@@ -251,6 +251,7 @@
         box-shadow: 0 10px 40px rgba(214, 182, 123, 0.25);
       }
 
+      .academic-card h3,
       .academic-card h4 {
         color: var(--mellis-black);
         font-size: 24px;
@@ -261,6 +262,7 @@
         display: inline-block;
       }
 
+      .academic-card h4.item-title,
       .academic-card h5 {
         color: var(--mellis-base);
         font-size: 18px;
@@ -331,10 +333,12 @@
         transform: translateX(5px);
       }
 
+      .publication-item h4.item-title,
       .publication-item h5 {
         color: var(--mellis-black);
         font-size: 18px;
         font-weight: 600;
+        margin-top: 0;
         margin-bottom: 10px;
         line-height: 1.4;
       }
@@ -539,6 +543,12 @@
 
       .awards-section .academic-card {
         background: linear-gradient(135deg, #fff 0%, #f8f9fa 100%);
+      }
+
+      @media (max-width: 991px) {
+        .academic-card {
+          height: auto;
+        }
       }
 
       @media (max-width: 768px) {
@@ -1150,6 +1160,12 @@
       }
 
       /* Responsive Design */
+      @media (max-width: 991px) {
+        .academic-card {
+          height: auto;
+        }
+      }
+
       @media (max-width: 768px) {
         .te-modal-content {
           width: 95%;
@@ -1297,10 +1313,10 @@
             <div class="main-menu__wrapper-inner">
               <div class="main-menu__left">
                 <div class="main-menu__logo">
-                  <a href="index.html"
+                  <a href="index.html" aria-label="Luxor Hospital Home"
                     ><img
                       src="assets/images/luxor_logo.png"
-                      alt=""
+                      alt="Luxor Hospital Vadodara"
                       width="151px"
                       height="51px"
                   /></a>
@@ -2036,6 +2052,7 @@
       </div>
       <!-- /.stricky-header -->
 
+      <main id="main-content">
       <!-- Page Header -->
       <section class="page-header">
         <div
@@ -2045,9 +2062,9 @@
         <div class="container">
           <div class="page-header__inner">
             <ul class="thm-breadcrumb list-unstyled">
-              <li><a href="index.html">Academics</a></li>
+              <li><a href="index.html">Home</a></li>
               <li><span>/</span></li>
-              <li>About</li>
+              <li>Academics</li>
             </ul>
             <h1 class="page-header__title">Academic & Clinical Research</h1>
           </div>
@@ -2100,8 +2117,9 @@
                 the field. His research focuses on innovative surgical
                 techniques, patient outcomes, and advancing the understanding of
                 plastic surgery procedures. With publications in prestigious
-                journals including the Indian Journal of Plastic Surgery (IJPS)
-                and the Journal of Plastic Reconstructive and Aesthetic Surgery
+                journals including the International Journal of Aesthetic Plastic
+                Surgery (IJAPS), Indian Journal of Plastic Surgery (IJPS), and
+                the Journal of Plastic Reconstructive and Aesthetic Surgery
                 (JPRAS), Dr. Nayak continues to contribute significantly to
                 medical literature and surgical advancement.
               </p>
@@ -2143,10 +2161,10 @@
           <div class="row">
             <div class="col-lg-6">
               <div class="academic-card">
-                <h4>Formal Education</h4>
+                <h3>Formal Education</h3>
                 <div class="timeline-item">
                   <div class="timeline-dot"></div>
-                  <h5>DNB - Plastic Surgery</h5>
+                  <h4 class="item-title">DNB - Plastic Surgery</h4>
                   <p><strong>Ganga Hospital, Coimbatore</strong></p>
                   <p class="publication-meta">
                     <i class="fas fa-graduation-cap"></i> Comprehensive training
@@ -2155,7 +2173,7 @@
                 </div>
                 <div class="timeline-item">
                   <div class="timeline-dot"></div>
-                  <h5>MBBS</h5>
+                  <h4 class="item-title">MBBS</h4>
                   <p><strong>Medical Degree</strong></p>
                   <p class="publication-meta">
                     <i class="fas fa-user-md"></i> Foundation in medical
@@ -2167,10 +2185,10 @@
 
             <div class="col-lg-6">
               <div class="academic-card">
-                <h4>Specialized Fellowships</h4>
+                <h3>Specialized Fellowships</h3>
                 <div class="timeline-item">
                   <div class="timeline-dot"></div>
-                  <h5>Fellowship in Advanced Cosmetic Surgery (FACS)</h5>
+                  <h4 class="item-title">Fellowship in Advanced Cosmetic Surgery (FACS)</h4>
                   <p><strong>Mumbai, India</strong></p>
                   <p class="publication-meta">
                     <i class="fas fa-award"></i> Advanced training in aesthetic
@@ -2179,7 +2197,7 @@
                 </div>
                 <div class="timeline-item">
                   <div class="timeline-dot"></div>
-                  <h5>International Fellowship - USA</h5>
+                  <h4 class="item-title">International Fellowship - USA</h4>
                   <p>
                     <strong
                       >Manhattan Eye, Ear, and Throat Hospital & New York Eye
@@ -2193,7 +2211,7 @@
                 </div>
                 <div class="timeline-item">
                   <div class="timeline-dot"></div>
-                  <h5>Hair Transplant Fellowship</h5>
+                  <h4 class="item-title">Hair Transplant Fellowship</h4>
                   <p><strong>Medispa, Jaipur</strong></p>
                   <p class="publication-meta">
                     <i class="fas fa-certificate"></i> Advanced hair restoration
@@ -2202,7 +2220,7 @@
                 </div>
                 <div class="timeline-item">
                   <div class="timeline-dot"></div>
-                  <h5>APSI KEM Microsurgery Fellowship</h5>
+                  <h4 class="item-title">APSI KEM Microsurgery Fellowship</h4>
                   <p>
                     <strong
                       >Tata Memorial Hospital, Mumbai & PGIEMR
@@ -2221,7 +2239,7 @@
       </section>
 
       <!-- <div class="section-divider"></div> -->
-      <section class="brand-one award-certi" style="margin-top: 120px">
+      <section class="brand-one award-certi" style="margin-top: 40px">
         <div class="container text-center">
           <div class="section-title">
             <span class="section-title__tagline">Research Highlights</span>
@@ -2243,9 +2261,10 @@
 
           <div class="welcome-one__btn-box pt-5" style="margin-top: 30px">
             <a
-              href="assets/images/academics/nayak-2025-body-contouring.pdf"
+              href="assets/pdf/nayak-2025-body-contouring.pdf"
               class="welcome-one__btn thm-btn"
               target="_blank"
+              rel="noopener noreferrer"
             >
               View Full PDF
             </a>
@@ -2268,230 +2287,258 @@
           <div class="row">
             <div class="col-12">
               <div class="academic-card">
-                <h4>Peer-Reviewed Publications</h4>
-
+                <h3>Peer-Reviewed Journal Publications (ORCID Verified)</h3>
+                <!-- 1. Male Hairline Design (2026) -->
                 <div class="publication-item">
-                  <h5>
-                    Innovative Approaches in Hair Transplantation: FUE
-                    Techniques in Indian Population
-                  </h5>
-                  <p class="publication-meta">
-                    <i class="fas fa-book"></i>
-                    <span>Indian Journal of Plastic Surgery (IJPS)</span>
-                  </p>
-                  <p>
-                    Comprehensive study examining modern follicular unit
-                    extraction techniques and their application in diverse hair
-                    types, with focus on patient outcomes and satisfaction in
-                    Indian population. The research addresses unique challenges
-                    in hair restoration for Indian patients.
-                  </p>
-                  <a
-                    href="https://orcid.org/0009-0004-5321-4608"
-                    target="_blank"
-                    class="publication-link"
-                  >
-                    View Publication <i class="fas fa-external-link-alt"></i>
-                  </a>
-                </div>
-
-                <div class="publication-item">
-                  <h5>
-                    Aesthetic Outcomes in Rhinoplasty: A Systematic Review of
-                    Techniques and Results
-                  </h5>
+                  <h4 class="item-title">
+                    Standardising Male Hairline Design in Hair Transplantation:
+                    A Landmark-based Marking Technique
+                  </h4>
                   <p class="publication-meta">
                     <i class="fas fa-book"></i>
                     <span
-                      >Journal of Plastic Reconstructive and Aesthetic Surgery
-                      (JPRAS)</span
+                      >International Journal of Aesthetic Plastic Surgery
+                      (IJAPS) &bull; August 2026 &bull; DOI:
+                      10.1177/30499240261462297</span
                     >
                   </p>
-                  <p>
-                    Systematic analysis of rhinoplasty techniques and their
-                    aesthetic outcomes across diverse patient populations. This
-                    research evaluates various surgical approaches and their
-                    impact on patient satisfaction and functional outcomes.
+                  <div
+                    style="
+                      display: flex;
+                      flex-wrap: wrap;
+                      gap: 15px;
+                      align-items: center;
+                    "
+                  >
+                    <a
+                      href="https://doi.org/10.1177/30499240261462297"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="publication-link"
+                    >
+                      View Publication <i class="fas fa-external-link-alt"></i>
+                    </a>
+                    <a
+                      href="assets/pdf/3rd-Paper-IJAPS.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="publication-link"
+                    >
+                      View Full PDF <i class="fas fa-file-pdf"></i>
+                    </a>
+                  </div>
+                </div>
+
+                <!-- 2. CO2 Lasers (2025) -->
+                <div class="publication-item">
+                  <h4 class="item-title">
+                    The Expanding Role of CO<sub>2</sub> Lasers in Plastic and
+                    Cosmetic Surgery: An Eight-year Single-centre Experience and
+                    Narrative Review
+                  </h4>
+                  <p class="publication-meta">
+                    <i class="fas fa-book"></i>
+                    <span
+                      >International Journal of Aesthetic Plastic Surgery
+                      (IJAPS) &bull; December 2025 &bull; DOI:
+                      10.1177/30499240251387329</span
+                    >
                   </p>
                   <a
-                    href="https://orcid.org/0009-0004-5321-4608"
+                    href="https://doi.org/10.1177/30499240251387329"
                     target="_blank"
+                    rel="noopener noreferrer"
                     class="publication-link"
                   >
                     View Publication <i class="fas fa-external-link-alt"></i>
                   </a>
                 </div>
 
+                <!-- 3. VASER Liposuction (2025) -->
                 <div class="publication-item">
-                  <h5>
-                    Microsurgical Techniques in Complex Reconstructive Surgery:
-                    A Clinical Study
-                  </h5>
+                  <h4 class="item-title">
+                    Body Contouring Using Vaser Liposuction: Retrospective
+                    Analysis of 175 Consecutive Cases at a Single Centre
+                  </h4>
                   <p class="publication-meta">
                     <i class="fas fa-book"></i>
-                    <span>Indian Journal of Plastic Surgery</span>
-                  </p>
-                  <p>
-                    Advanced microsurgical approaches for complex reconstructive
-                    cases, including free flap procedures and nerve
-                    reconstruction. The study presents innovative techniques for
-                    challenging reconstructive scenarios.
+                    <span
+                      >International Journal of Aesthetic Plastic Surgery
+                      (IJAPS) &bull; April 2025 &bull; DOI:
+                      10.1177/30499240251322302</span
+                    >
                   </p>
                   <a
-                    href="https://orcid.org/0009-0004-5321-4608"
+                    href="https://doi.org/10.1177/30499240251322302"
                     target="_blank"
+                    rel="noopener noreferrer"
                     class="publication-link"
                   >
                     View Publication <i class="fas fa-external-link-alt"></i>
                   </a>
                 </div>
 
+                <!-- 4. Free-flap cover around knee (2014) -->
                 <div class="publication-item">
-                  <h5>
-                    Breast Reconstruction: Patient Satisfaction and Long-term
-                    Outcomes
-                  </h5>
+                  <h4 class="item-title">
+                    Free-flap cover of complex defects around the knee using the
+                    descending genicular artery as the recipient pedicle
+                  </h4>
                   <p class="publication-meta">
                     <i class="fas fa-book"></i>
-                    <span>Journal of Plastic Surgery International</span>
-                  </p>
-                  <p>
-                    Comprehensive analysis of various breast reconstruction
-                    techniques and their impact on long-term patient
-                    satisfaction, quality of life, and aesthetic results. The
-                    research includes comparative studies of different
-                    reconstructive methods.
+                    <span
+                      >Journal of Plastic, Reconstructive &amp; Aesthetic
+                      Surgery (JPRAS) &bull; January 2014 &bull; DOI:
+                      10.1016/j.bjps.2013.09.011</span
+                    >
                   </p>
                   <a
-                    href="https://orcid.org/0009-0004-5321-4608"
+                    href="https://doi.org/10.1016/j.bjps.2013.09.011"
                     target="_blank"
+                    rel="noopener noreferrer"
                     class="publication-link"
                   >
                     View Publication <i class="fas fa-external-link-alt"></i>
                   </a>
                 </div>
 
+                <!-- 5. Static wrist position on grip strength (2011) -->
                 <div class="publication-item">
-                  <h5>
-                    Facial Rejuvenation: Contemporary Surgical and Non-Surgical
-                    Approaches
-                  </h5>
+                  <h4 class="item-title">Effect of static wrist position on grip strength</h4>
                   <p class="publication-meta">
                     <i class="fas fa-book"></i>
-                    <span>Aesthetic Surgery Journal</span>
-                  </p>
-                  <p>
-                    Exploration of modern techniques in facial aesthetic surgery
-                    combining surgical facelifts with non-surgical rejuvenation
-                    procedures. The study evaluates outcomes and patient
-                    satisfaction with combination treatments.
+                    <span
+                      >Indian Journal of Plastic Surgery (IJPS) &bull; 2011
+                      &bull; DOI: 10.4103/0970-0358.81440</span
+                    >
                   </p>
                   <a
-                    href="https://orcid.org/0009-0004-5321-4608"
+                    href="https://doi.org/10.4103/0970-0358.81440"
                     target="_blank"
+                    rel="noopener noreferrer"
                     class="publication-link"
                   >
                     View Publication <i class="fas fa-external-link-alt"></i>
-                  </a>
-                </div>
-
-                <div class="publication-item">
-                  <h5>
-                    Body Contouring After Massive Weight Loss: Surgical
-                    Techniques and Results
-                  </h5>
-                  <p class="publication-meta">
-                    <i class="fas fa-book"></i>
-                    <span>Plastic and Reconstructive Surgery</span>
-                  </p>
-                  <p>
-                    Analysis of body contouring procedures for post-bariatric
-                    patients, including abdominoplasty, thigh lift, and arm lift
-                    techniques. Focus on patient safety, outcomes, and
-                    satisfaction.
-                  </p>
-                  <a
-                    href="https://orcid.org/0009-0004-5321-4608"
-                    target="_blank"
-                    class="publication-link"
-                  >
-                    View Publication <i class="fas fa-external-link-alt"></i>
-                  </a>
-                </div>
-
-                <div class="publication-item">
-                  <h5>
-                    Cleft Lip and Palate Management: A Comprehensive Approach
-                  </h5>
-                  <p class="publication-meta">
-                    <i class="fas fa-book"></i>
-                    <span>Journal of Craniofacial Surgery</span>
-                  </p>
-                  <p>
-                    Detailed study on comprehensive cleft management from
-                    infancy through adolescence, including surgical techniques,
-                    speech therapy integration, and long-term outcomes. Emphasis
-                    on multidisciplinary approach.
-                  </p>
-                  <a
-                    href="https://orcid.org/0009-0004-5321-4608"
-                    target="_blank"
-                    class="publication-link"
-                  >
-                    View Publication <i class="fas fa-external-link-alt"></i>
-                  </a>
-                </div>
-
-                <div class="publication-item">
-                  <h5>
-                    Burn Reconstruction: Modern Techniques for Optimal
-                    Functional and Aesthetic Results
-                  </h5>
-                  <p class="publication-meta">
-                    <i class="fas fa-book"></i>
-                    <span>Journal of Burn Care & Research</span>
-                  </p>
-                  <p>
-                    Advanced techniques for burn reconstruction, including skin
-                    grafting, flap procedures, and microsurgery. Focus on
-                    functional outcomes, patient satisfaction, and long-term
-                    results.
-                  </p>
-                  <a
-                    href="https://orcid.org/0009-0004-5321-4608"
-                    target="_blank"
-                    class="publication-link"
-                  >
-                    View Publication <i class="fas fa-external-link-alt"></i>
-                  </a>
-                </div>
-
-                <div class="publication-item">
-                  <h5>
-                    Hand Surgery: Current Techniques and Outcomes in Complex
-                    Cases
-                  </h5>
-                  <p class="publication-meta">
-                    <i class="fas fa-book"></i>
-                    <span>Hand Surgery</span>
-                  </p>
-                  <p>
-                    Clinical evaluation of tendon repair, nerve reconstruction,
-                    and microsurgical hand restoration procedures aimed at
-                    preserving dexterity, sensation, and long-term upper-limb
-                    function in complex hand trauma cases.
-                  </p>
-                  <a href="publications.html" class="publication-link">
-                    View Publications <i class="fas fa-arrow-right"></i>
                   </a>
                 </div>
               </div>
-            </div>
-          </div>
 
-          <div class="row mt-4">
-            <div class="col-12 text-center">
-              <a href="publications.html" class="thm-btn"> All Publications </a>
+              <div class="academic-card">
+                <h3>Conference Presentations &amp; Abstracts</h3>
+                <div class="publication-item">
+                  <h4 class="item-title">
+                    Body Contouring Using Vaser Liposuction: Retrospective
+                    Analysis of 175 Consecutive Cases at a Single Centre
+                  </h4>
+                  <p class="publication-meta">
+                    <i class="fas fa-microphone"></i>
+                    <span
+                      >BAAPS 2025 &mdash; British Association of Aesthetic
+                      Plastic Surgeons Annual Scientific Meeting &bull;
+                      2025</span
+                    >
+                  </p>
+                </div>
+                <div class="publication-item">
+                  <h4 class="item-title">Double chin correction &mdash; our approach</h4>
+                  <p class="publication-meta">
+                    <i class="fas fa-microphone"></i>
+                    <span
+                      >AESURG&ndash;ISAPS 2025 &mdash; IAAPS Annual Meeting with
+                      ISAPS &bull; 2025</span
+                    >
+                  </p>
+                </div>
+                <div class="publication-item">
+                  <h4 class="item-title">
+                    VASER Liposuction &mdash; Technique and Experience from a
+                    Single-Surgeon Series
+                  </h4>
+                  <p class="publication-meta">
+                    <i class="fas fa-microphone"></i>
+                    <span>AIIMS Aesthetic Surgery Update 2024 &bull; 2024</span>
+                  </p>
+                </div>
+                <div class="publication-item">
+                  <h4 class="item-title">
+                    VASER liposuction and CO<sub>2</sub> lasers in aesthetic
+                    plastic surgery
+                  </h4>
+                  <p class="publication-meta">
+                    <i class="fas fa-microphone"></i>
+                    <span
+                      >APSICON 2024 &mdash; Annual Conference of the Association
+                      of Plastic Surgeons of India &bull; 2024</span
+                    >
+                  </p>
+                </div>
+                <div class="publication-item">
+                  <h4 class="item-title">
+                    Vaser Liposuction for Body Contouring: My Experience Using
+                    It for the Last 2 Years
+                  </h4>
+                  <p class="publication-meta">
+                    <i class="fas fa-microphone"></i>
+                    <span
+                      >AESURG 2023 &mdash; Indian Association of Aesthetic
+                      Plastic Surgeons &bull; 2023</span
+                    >
+                  </p>
+                </div>
+                <div class="publication-item">
+                  <h4 class="item-title">
+                    Challenges in starting and maintaining a solo aesthetic
+                    practice in the first 3 years
+                  </h4>
+                  <p class="publication-meta">
+                    <i class="fas fa-microphone"></i>
+                    <span
+                      >AESURG 2020 &mdash; Indian Association of Aesthetic
+                      Plastic Surgeons &bull; 2020</span
+                    >
+                  </p>
+                </div>
+                <div class="publication-item">
+                  <h4 class="item-title">
+                    Microsurgical Head and Neck Reconstructions: Our Experience
+                    and Outcomes at a Tertiary Care Hospital in Rural Western
+                    India
+                  </h4>
+                  <p class="publication-meta">
+                    <i class="fas fa-microphone"></i>
+                    <span
+                      >IAOO 2017 &mdash; 5th World Congress of the International
+                      Academy of Oral Oncology &bull; 2017</span
+                    >
+                  </p>
+                </div>
+                <div class="publication-item">
+                  <h4 class="item-title">
+                    54 free flaps in 6 months for head &amp; neck
+                    reconstructions
+                  </h4>
+                  <p class="publication-meta">
+                    <i class="fas fa-microphone"></i>
+                    <span
+                      >APSICON 2016 &mdash; Annual Conference of the Association
+                      of Plastic Surgeons of India &bull; 2016</span
+                    >
+                  </p>
+                </div>
+                <div class="publication-item">
+                  <h4 class="item-title">
+                    Outcome Analysis of the Use of Free Flaps in Chronic
+                    Osteomyelitis of the Long Bones
+                  </h4>
+                  <p class="publication-meta">
+                    <i class="fas fa-microphone"></i>
+                    <span
+                      >WSRM 2015 &mdash; 8th Congress of the World Society for
+                      Reconstructive Microsurgery &bull; 2015</span
+                    >
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -2509,7 +2556,7 @@
           <div class="row">
             <div class="col-lg-4">
               <div class="academic-card">
-                <h4>Professional Memberships</h4>
+                <h3>Professional Memberships</h3>
                 <ul>
                   <li>
                     International Society of Aesthetic Plastic Surgery (ISAPS) -
@@ -2532,7 +2579,7 @@
 
             <div class="col-lg-4">
               <div class="academic-card">
-                <h4>Awards & Certifications</h4>
+                <h3>Awards & Certifications</h3>
                 <ul>
                   <li>Fellowship Certificate - Advanced Cosmetic Surgery</li>
                   <li>APSI IXth IPRAS National Travelling Fellowship</li>
@@ -2547,7 +2594,7 @@
 
             <div class="col-lg-4">
               <div class="academic-card">
-                <h4>Teaching & Mentorship</h4>
+                <h3>Teaching & Mentorship</h3>
                 <ul>
                   <li>Guest Faculty - Plastic Surgery Training Programs</li>
                   <li>Workshop Instructor - Hair Transplantation Techniques</li>
@@ -2574,7 +2621,7 @@
           <div class="row">
             <div class="col-lg-6">
               <div class="academic-card">
-                <h4>Primary Research Areas</h4>
+                <h3>Primary Research Areas</h3>
                 <ul>
                   <li>
                     <strong>Hair Restoration Surgery:</strong> Advanced
@@ -2599,7 +2646,7 @@
 
             <div class="col-lg-6">
               <div class="academic-card">
-                <h4>Ongoing Research Projects</h4>
+                <h3>Ongoing Research Projects</h3>
                 <ul>
                   <li>
                     <strong>Patient Outcomes Study:</strong> Long-term
@@ -2637,10 +2684,10 @@
           <div class="row">
             <div class="col-12">
               <div class="academic-card">
-                <h4>Conducted Workshops</h4>
+                <h3>Conducted Workshops</h3>
 
                 <div class="publication-item">
-                  <h5>Advanced Hair Transplantation Workshop</h5>
+                  <h4 class="item-title">Advanced Hair Transplantation Workshop</h4>
                   <p class="publication-meta">
                     Multiple sessions conducted across India
                   </p>
@@ -2651,7 +2698,7 @@
                 </div>
 
                 <div class="publication-item">
-                  <h5>Rhinoplasty Masterclass</h5>
+                  <h4 class="item-title">Rhinoplasty Masterclass</h4>
                   <p class="publication-meta">Annual training program</p>
                   <p>
                     Comprehensive training in aesthetic and functional
@@ -2660,7 +2707,7 @@
                 </div>
 
                 <div class="publication-item">
-                  <h5>Facial Aesthetics Symposium</h5>
+                  <h4 class="item-title">Facial Aesthetics Symposium</h4>
                   <p class="publication-meta">CME accredited program</p>
                   <p>
                     Discussion on latest trends in facial rejuvenation,
@@ -2669,7 +2716,7 @@
                 </div>
 
                 <div class="publication-item">
-                  <h5>Microsurgery Training Course</h5>
+                  <h4 class="item-title">Microsurgery Training Course</h4>
                   <p class="publication-meta">Advanced training program</p>
                   <p>
                     Intensive microsurgical skills development for
@@ -2700,7 +2747,7 @@
           <div class="row justify-content-center">
             <div class="col-lg-8">
               <div class="academic-card" style="text-align: center">
-                <h4>Connect for Research & Training</h4>
+                <h3>Connect for Research & Training</h3>
                 <p style="font-size: 16px; margin-bottom: 30px">
                   Interested in research collaboration, fellowship
                   opportunities, or academic partnerships? We welcome inquiries
@@ -2780,6 +2827,7 @@
           </div>
         </div>
       </section>
+      </main>
 
       <!--Site Footer Start-->
       <footer class="site-footer" id="footer">
@@ -2838,7 +2886,7 @@
                     <li><a href="gallery.html">Gallery</a></li>
                     <li><a href="blog.html">Blogs</a></li>
                     <li><a href="academic.html">Academics</a></li>
-                    <li><a href="publications.html">Publications</a></li>
+                    <!-- <li><a href="publications.html">Publications</a></li> -->
                   </ul>
                 </div>
               </div>
@@ -2927,8 +2975,8 @@
         ></span>
 
         <div class="logo-box">
-          <a href="index.html" aria-label="logo image"
-            ><img src="assets/images/luxor_logo.png" width="90" alt=""
+          <a href="index.html" aria-label="Luxor Hospital Home"
+            ><img src="assets/images/luxor_logo.png" width="90" alt="Luxor Hospital Vadodara"
           /></a>
         </div>
         <div class="mobile-nav__container"></div>
